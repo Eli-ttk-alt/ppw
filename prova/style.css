@@ -1,0 +1,116 @@
+body {
+    margin: 1% 3%;
+    height: 100vh;
+    background-color: #b7abab;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div {
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.logo img {
+    width: 20%;
+    height: auto;
+}
+
+.menu{
+    background-color: white;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.link{
+    padding: 30px;
+    font-size: 22px;
+}
+
+.link2 {
+    text-decoration: underline;
+    font-size: 18px;
+    color: black;
+    align-self: flex-end;
+    margin-bottom: 100px;
+}
+
+.link3 {
+    font-size: 15px;
+    color: black;
+}
+
+.galeria {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+
+.foto_galeria{
+    width: 75%;
+    height: auto;
+}
+
+.cartoes {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.cartao{
+    background-color: white;
+    width: 22%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.5);
+}
+
+.imagem{
+    width: 100%;
+    display: block;
+    margin: 0 auto;
+}
+
+p {
+    font-size: 20px;
+    text-align: justify;
+}
+
+footer {
+    height: 70px;
+    background-color: white; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.5);
+}
+
+.esquerda {
+    margin: 0;
+    width: 40%;
+    display: flex;
+    padding: 15px;
+    justify-content: space-around;
+    vertical-align: middle;
+}
+
+.direita {
+    margin: 0;
+    width: 30%;
+    display: flex;
+    padding: 15px;
+    justify-content: space-around;
+    vertical-align: middle;
+}
